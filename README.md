@@ -2,6 +2,12 @@
 
 An AI agent that drafts emails grounded in a local knowledge base, then pauses for human approval before sending — built with LangGraph, a local LLM (Ollama), and a local vector store (Qdrant).
 
+## Dry-run demo
+
+![Illustrated dry run showing a drafted email, the approval options, and simulated send output](docs/email-agent-dry-run.gif)
+
+This demo uses a sample draft. No email is sent.
+
 ## Why this exists
 
 Autonomous agents that take real-world actions (sending emails, running queries, calling APIs) are risky without a human checkpoint. This project demonstrates a production-style pattern for pairing LLM autonomy with human oversight: the agent retrieves relevant context and drafts an email, but a human must approve, edit, or reject it before anything is actually sent.
